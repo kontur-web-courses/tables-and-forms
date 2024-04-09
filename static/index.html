@@ -8,7 +8,71 @@
 <body>
 <main>
     <h1>Найди себе друга!</h1>
+    <form action="/pets/orders" method="post">
+        <label>
+            Тип питомца
+            <select name="petType">
+                    <option value="cat" selected>Кошка
+                    <option value="dog">Собака
+                    <option value="tiger">Тигр
+            </select>
+        </label>
 
+        <label>
+            Пол питомца
+            <label>
+                <input type="radio" name="gender" value="boy" checked>Мужской
+            </label>
+            <label>
+                <input type="radio" name="gender" value="girl">Женский
+            </label>
+            <label>
+                <input type="radio" name="gender" value="none">Отсутствует
+            </label>
+        </label>
+
+        <label>
+            Цвет глаз
+            <input type="color" name="eyeColor">
+        </label>
+
+        <label>
+            Длина хвоста
+            <input type="number" name="tailLength" required value="75" max="120" min="7" placeholder="7-120">
+        </label>
+
+        <label>
+            Имя хозяина
+            <input type="text" name="name" required minlength="3" maxlength="50" placeholder="Билли">
+        </label>
+
+        <label>
+            Дата рождения
+            <input type="date" name="dateOfBirth" required value="01-01-2001">
+        </label>
+        
+        <label>
+            Email
+            <input type="email" name="email" required placeholder="email">
+        </label>
+
+        <label>
+            Контактный номер
+            <input type="tel" name="phone" required placeholder="номер телефона">
+        </label>
+
+
+
+        <label>
+            Правила
+            <input type="checkbox" required value="true" name="rules"> Я как Герасим на всё согласен
+        </label>
+        <button type="submit">
+            Зарегистрироваться
+        </button>
+        <button type="reset"> Сбросить
+        </button>
+    </form>
     <!--Форму размещай тут-->
 
 </main>
