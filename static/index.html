@@ -10,6 +10,65 @@
     <h1>Найди себе друга!</h1>
 
     <!--Форму размещай тут-->
+    <form action="/pets/orders" method="POST">
+        <label>Выберите питомца:
+            <select name="petType">
+                <option value="cat">Кошка</option>
+                <option value="dog">Собака</option>
+                <option value="turtle">Черепаха</option>
+                <option value="parrot">Попугай</option>
+            </select>
+        </label>
+        <br>
+
+        <label>Выберите пол:
+            <label><input type="radio" name="gender" value="boy" checked> Мужчина</label>
+            <label><input type="radio" name="gender" value="girl"> Женщина</label>
+            <label><input type="radio" name="gender" value="none"> Не скажу</label>
+        </label>
+        <br>
+
+        <label>Выберите цвет глаз:
+            <input type="color" name="eyeColor">
+        </label>
+        <br>
+
+        <label>Укажите длину хвоста (см):
+            <input type="number" name="tailLength" min="7" max="120" value="55" required>
+        </label>
+        <br>
+
+        <label>Укажите имя питомца:
+            <input type="text" minlength="3" maxlength="50" name="name" value="Вася" required>
+        </label>
+        <br>
+
+        <label>Укажите дату рождения:
+            <input type="date" name="dateOfBirth" value="2003-01-03" required>
+        </label>
+        <br>
+
+        <label>Укажите email:
+            <input type="email" name="email" value="email@ya.ru" required>
+        </label>
+        <br>
+
+        <label>Укажите номер телефона:
+            <input type="tel" name="phone" value="88005553535" required>
+        </label>
+        <br>
+
+        <label>
+            <input type="checkbox" name="rules" value="true"> Я согласен с условиями
+        </label>
+        <br>
+
+
+        <button type="submit">Отправить</button>
+        <br>
+        <input type="reset" value="Сбросить">
+        <br>
+    </form>
 
 </main>
 </body>
