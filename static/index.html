@@ -9,7 +9,87 @@
 <main>
     <h1>Найди себе друга!</h1>
 
-    <!--Форму размещай тут-->
+    <form action="/pets/orders" method="POST">
+        <label for="name">
+            Имя питомца:<br>
+            <input type="text" id="name" name="name" value="Барбоскин" placeholder="Имя вашего питомца">
+        </label><br>
+
+        <br>
+
+        <select name="petType">
+            <option value="dog" selected>Собака</option>
+            <option value="car">Кошка</option>
+            <option value="tiger">Тигр</option>
+        </select><br>
+
+        <br>
+
+        <label>
+            <label>
+                <input type="radio" id="gender" name="gender" value="boy" checked>Мужчина<br>
+            </label>
+    
+            <label>
+                <input type="radio" id="gender" name="gender" value="girl">Женщина<br>
+            </label>
+    
+            <label>
+                <input type="radio" id="gender" name="gender" value="none">Нет<br>
+            </label>
+        </label>
+   
+        <br>
+
+        <label for="eyeColor">
+            Цвет глаз:<br>
+            <input type="color" id="eyeColor" name="eyeColor" value="#ff0000">
+        </label><br>
+
+        <br>
+
+        <label for="tailLength">
+            Длина хвоста:<br>
+            <input type="number" id="tailLength" name="tailLength" value="42" placeholder="от 7 до 120">
+        </label><br>
+
+        <br>
+
+        <label for="dateOfBirth">
+            Дата рождения:<br>
+            <input type="date" id="dateOfBirth" name="dateOfBirth" value="2024-01-01">
+        </label><br>
+
+        <br>
+
+        <label for="email">
+            Электронна почта:<br>
+            <input type="email" id="email" name="email" value="asd@asd" placeholder="example@gmail.com">
+        </label><br>
+
+        <br>
+
+        <label for="phone">
+            Номер телефона<br>
+            <input type="tel" id="phone" name="phone" pattern="\+7[0-9]{10}" value="+79127458292" placeholder="+7-xxx-xxx-xx-xx">
+        </label><br>
+
+        <br>
+
+        <label for="rules">
+            Согласен с правилами<br>
+            <input type="checkbox" id="rules" name="rules" value="true">
+        </label><br>
+
+        <br>
+
+        <input type="submit" value="Отправить"><br>
+
+        <br>
+
+        <input type="reset" value="Сбросить">
+    </form>
+      
 
 </main>
 </body>
