@@ -9,7 +9,51 @@
 <main>
     <h1>Найди себе друга!</h1>
 
-    <!--Форму размещай тут-->
+    <form method="POST" action="/pets/orders">
+        <label for="petType">Тип питомца:</label><br>
+        <select id="petType" name="petType">
+            <option value="dog" selected>Собака</option>
+            <option value="cat">Кошка</option>
+            <option value="parrot">Попугай</option>
+            <option value="hamster">Хомяк</option>
+        </select><br><br>
+    
+        <label for="eyeColor">Цвет глаз питомца:</label><br>
+        <input type="color" id="eyeColor" name="eyeColor" value="#00ff00"><br><br>
+    
+        <label for="tailLength">Длина хвоста (см):</label><br>
+        <input type="number" id="tailLength" name="tailLength" value="10" min="0"><br><br>
+    
+        <label for="name">Имя питомца:</label><br>
+        <input type="text" id="name" name="name" placeholder="Барсик" value="Барсик"><br><br>
+
+        <label>Пол питомца:</label><br>
+        <input type="radio" id="gender-boy" name="gender" value="boy" checked>
+        <label for="gender-boy">Мальчик</label><br>
+        <input type="radio" id="gender-girl" name="gender" value="girl">
+        <label for="gender-girl">Девочка</label><br><br>
+
+		<!-- dateOfBirth -->
+        <label for="dateOfBirth">Дата рождения питомца:</label><br>
+        <input type="date" id="dateOfBirth" name="dateOfBirth" value="2024-01-01"><br><br>
+    
+        <!-- email -->
+        <label for="email">Ваш Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@example.com" value="test@example.com"><br><br>
+    
+        <!-- phone -->
+        <label for="phone">Телефон:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="+7 900 000 00 00" value="+79000000000"><br><br>
+    
+        <!-- rules -->
+        <input type="checkbox" id="rules" name="rules" value="true" required>
+        <label for="rules">Я согласен с правилами</label><br><br>
+    
+        <!-- Кнопки -->
+        <button type="submit">Отправить</button>
+        <button type="reset">Сбросить</button>
+    </form>
+
 
 </main>
 </body>
