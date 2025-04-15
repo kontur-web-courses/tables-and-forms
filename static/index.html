@@ -17,7 +17,28 @@
                 <option value="tiger">tiger</option>
             </select>
         </label>
-
+        <br>
+        <label>
+            <input type="radio" name="gender" value="boy"> Мужчина
+        </label>
+        <br>
+        <label>
+            <input type="radio" name="gender" value="girl"> Женщина
+        </label>
+        <br>
+        <label>
+            <input type="radio" name="gender" value="none"> Не решил ещё
+        </label>
+        <br>
+        <label>
+            Цвет глаз <input type="color" name="eyeColor">
+        </label>
+        <br>
+        <label>
+            длина хвоста
+            <input type="number" name="tailLength" required>
+        </label>
+        <br>
         <label>
             Имя
             <input type="text" name="name" required>
@@ -39,7 +60,8 @@
         </label>
         <br>
         <label>
-            <input type="checkbox" name="rules" value="true" required>Согласен с правилами
+            <input type="checkbox" name="rules" value="true" required>Согласен
+            с правилами
         </label>
         <br>
         <button name="submit">
