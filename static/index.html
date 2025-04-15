@@ -9,8 +9,50 @@
 <main>
     <h1>Найди себе друга!</h1>
 
-    <!--Форму размещай тут-->
-
+    <!--Форму размещай тут
+petType
+gender
+eyeColor
+tailLength
+name
+dateOfBirth
+email
+phone
+rules
+    -->
+    <form action="/pets/orders" method="post">
+        <label>Ваше любимое животное
+            <select name="petType">
+                <option value="dog" selected>Собака</option>
+                <option value="cat">Кошка</option>
+                <option value="two cat">Две кошки</option>
+            </select>
+        </label>
+        <br>
+        <label>
+            Имя
+            <input type="text" name="name" required>
+        </label>
+        <br>
+        <label>
+            Дата рождения
+            <input type="date" name="dateOfBirth" required>
+        </label>
+        <br>
+        <label>
+            Email
+            <input type="email" name="email" required>
+        </label>
+        <br>
+        <label>
+            phone
+            <input type="tel" name="phone" required>
+        </label>
+        <br>
+        <button name="submit">
+            <strong>Отправьте нам</strong> сообщение
+        </button>
+    </form>
 </main>
 </body>
 </html>
