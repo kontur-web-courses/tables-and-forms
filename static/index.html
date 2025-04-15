@@ -8,8 +8,65 @@
 <body>
 <main>
     <h1>Найди себе друга!</h1>
-
-    <!--Форму размещай тут-->
+    <form method="post" action="/pets/orders">
+        <label>
+            Тип животного
+            <select name="petType" required>
+                <option value="cat">Собака</option>
+                <option value="dog">Крокодил</option>
+            </select>
+        </label>
+        <br>
+        <label>
+            <input type="radio" name="gender" value="boy" required> Мальчик
+        </label>
+        <br>
+        <label>
+            <input type="radio" name="gender" value="girl"> Девочка
+        </label>
+        <br>
+        <label>
+            <input type="radio" name="gender" value="none" checked> Никто...
+        </label>
+        <br>
+        <label>
+            Длина хвоста
+            <input type="number" min="7" max="120" name="tailLength" placeholder="Введите длину хвоста" required>
+        </label>
+        <br>
+        <label>
+            Цвет глаз
+            <input type="color" name="eyeColor" required>
+        </label>
+        <br>
+        <label>
+            Имя
+            <input type="text" name="name" placeholder="Введите имя" required>
+        </label>
+        <br>
+        <label>
+            День рождения
+            <input type="date" name="dateOfBirth" required>
+        </label>
+        <br>
+        <label>
+            Почта
+            <input type="email" name="email" required placeholder="xxx@xxx.xxx">
+        </label>
+        <br>
+        <label>
+            Номер телефона
+            <input type="tel" name="phone" required placeholder="+xxxxxxxxxxx">
+        </label>
+        <br>
+        <label>
+            <input type="checkbox" name="rules" value="true" required checked>
+            Согласен с правилами
+        </label>
+        <br>
+        <button type="submit">Отправить</button>
+        <button type="reset">Сбросить</button>
+    </form>
 
 </main>
 </body>
