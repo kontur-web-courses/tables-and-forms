@@ -9,7 +9,69 @@
 <main>
     <h1>Найди себе друга!</h1>
 
-    <!--Форму размещай тут-->
+    <form class="orders" action="/pets/orders" method="POST">
+
+        <p>
+            <label for="name">Имя</label><br>
+            <input type="text" id="name" name="name" placeholder="Укажите ваше имя" required>
+        </p>
+
+        <p>
+            <label for="petType">Тип питомца</label><br>
+            <select id="petType" name="petType" required>
+                <option value="cat">Кошка</option>
+                <option value="tiger">Тигр</option>
+                <option value="dog">Собака</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="boy">Пол питомца</label><br>
+            <input type="radio" id="boy" name="gender" value="boy" required>
+            <label for="boy">Мальчик</label>
+
+            <input type="radio" id="girl" name="gender" value="girl" required>
+            <label for="girl">Девочка</label>
+
+            <input type="radio" id="none" name="gender" value="none" required>
+            <label for="none">Не определено</label>
+        </p>
+
+        <p>
+            <label for="eyeColor">Цвет глаз</label><br>
+            <input type="color" id="eyeColor" name="eyeColor" required>
+        </p>
+
+        <p>
+            <label for="tailLength">Длина хвоста</label><br>
+            <input type="number" id="tailLength" name="tailLength" placeholder="Введите длину хвоста" required>
+        </p>
+
+        <p>
+            <label for="dateOfBirth">Дата рождения</label><br>
+            <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+        </p>
+
+        <p>
+            <label for="email">Электронная почта</label><br>
+            <input type="email" id="email" name="email" placeholder="ivanpetrov@gmail.com" required>
+        </p>
+
+        <p>
+            <label for="phone">Телефон</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (XXX) XXX-XX-XX" required>
+        </p>
+
+        <p>
+            <label for="rules">Согласие с правилами</label><br>
+            <input type="checkbox" id="rules" name="rules" value="true" required>
+            <label for="rules">Я принимаю правила</label>
+        </p>
+
+        <button type="submit">Отправить заявку</button>
+
+        <button type="reset">Сбросить</button>
+    </form>
 
 </main>
 </body>
