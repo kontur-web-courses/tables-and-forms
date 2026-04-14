@@ -8,9 +8,48 @@
 <body>
 <main>
     <h1>Найди себе друга!</h1>
+    <form action="/pets/orders" method="POST">
+        <label for="petType">
+            Ваше животное
+            <select required name="petType" id="petType">
+                <option value="cat">Кошка</option>
+                <option value="dog">Собака</option>
+                <option value="tiger">Тигр</option>
+            </select>
+        </label>
+        <label for="gender">
+            Пол
+            <select required name="gender" id="gender">
+                <option value="boy">Мужской</option>
+                <option value="girl">Женский</option>
+                <option value="none">Нет</option>
+            </select>
+        </label>
+        <label for="eyeColor">Цвет глаз</label>
+        <input type="color" id="eyeColor" name="eyeColor" required>
+        <br><br>
+        <label for="tailLength">Длина хвоста</label>
+        <input type="number" placeholder="Введите длину хвоста" id="tailLength"  name="tailLength" min="7" max="120">
+        <br><br>
+        <label for="name">Имя питомца</label>
+        <input type="text" placeholder="Введите имя питомца" id="name" name="name" value="dfhug" required>
+        <br><br>
+        <label for="dateOfBirth">Дата рождения питомца</label>
+        <input type="date" placeholder="Введите дату рождения" id="dateOfBirth" name="dateOfBirth" required>
+        <br><br>
+        <label for="email">Ваш email</label>
+        <input type="email" placeholder="example@cheto.com" id="email" name="email" value="example@dsfm.com">
+        <br><br>
+        <label for="phone">Ваш номер телефона</label>
+        <input type="tel" placeholder="Введите номер телефона" id="phone" name="phone" value="89348538984" required>
+        <br><br>
+        <label for="rules">Я согласен не обижать питомца</label>
+        <input type="checkbox" id="rules" name="rules" value="true" required>true
+        <br><br>
+        <button type="submit">Отправить форму</button>
 
-    <!--Форму размещай тут-->
-
+        <button type="reset">Очистить</button>
+    </form>
 </main>
 </body>
 </html>

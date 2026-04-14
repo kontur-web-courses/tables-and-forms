@@ -1,6 +1,10 @@
 body {
     background-color: #F2F2F2;
 }
+label {
+    display: block;
+    margin-bottom: 5px;
+}
 
 main {
     box-sizing: border-box;
