@@ -10,29 +10,54 @@
     <h1>Найди себе друга!</h1>
 
     <form action="/pets/orders" method="post">
-        <select name="petType" required>
-            <option value="" disabled selected>Выберите тип питомца</option>
-            <option value="cat">Кот</option>
-            <option value="dog">Собака</option>
-            <option value="tiger">Тигр</option>
-        </select>
-        <select name="gender" required>
-            <option value="" disabled selected>Выберите пол</option>
-            <option value="boy">Мужской</option>
-            <option value="girl">Женский</option>
-            <option value="none">Средний</option>
-        </select>
-        
-        <input type="text" name="eyeColor" placeholder="Цвет глаз" required>
-        <input type="text" name="tailLength" placeholder="Длина хвоста" required>
-        <input type="text" name="name" placeholder="Имя" required>
-        <input type="date" name="dateOfBirth" placeholder="Дата рождения" required>
-        <input type="email" name="email" placeholder="Email" required>
-        <input type="tel" name="phone" placeholder="Телефон" required>
-        <input type="checkbox" name="rules" required>
-        <label for="rules">Согласен с правилами</label>
-
+        <label>
+            Тип питомца
+            <select name="petType" required>
+                <option value="" disabled selected>Выберите питомца</option>
+                <option value="cat">Кот</option>
+                <option value="dog">Собака</option>
+                <option value="tiger">Тигр</option>
+            </select>
+        </label>
+        <label>
+            Пол
+            <select name="gender" required>
+                <option value="" disabled selected>Выберите пол</option>
+                <option value="boy">Мужской</option>
+                <option value="girl">Женский</option>
+                <option value="none">Средний</option>
+            </select>
+        </label>
+        <label>
+            Цвет глаз
+            <input type="color" name="eyeColor" placeholder="введи цвет" required>
+        </label>
+        <label>
+            Длина хвоста
+            <input type="number" name="tailLength" placeholder="Необходимая длина" required>
+        </label>
+        <label>
+            Ваше имя
+            <input type="text" name="name" placeholder="Ну типо аниме Твоё имя" required>
+        </label>
+        <label>
+            Дата рождения
+            <input type="date" name="dateOfBirth" placeholder="Дата рождения" required>
+        </label>
+        <label>
+            Email
+            <input type="email" name="email" placeholder="Введите Email" required>
+        </label>
+        <label>
+            Номер телефона
+            <input type="tel" name="phone" placeholder="Введите Телефон" required>
+        </label>
+        <label>
+            <input type="checkbox" name="rules" value="true" required>
+            Согласен с правилами
+        </label>
         <button type="submit" class="button">Отправить</button>
+        <button type="reset" class="button">Сброс</button>
     </form>
 
     
