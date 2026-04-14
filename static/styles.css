@@ -22,6 +22,14 @@ h1 {
     color: rgba(173,38,164,0.67);
 }
 
+label {
+    display: block;
+}
+
+input:not([type='checkbox']):not([type='radio']) {
+    display: block;
+}
+
 .error {
     color: rgba(173,30,24,0.88);
 }
