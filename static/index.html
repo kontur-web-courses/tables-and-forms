@@ -1,16 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Форма выбора питомца</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<main>
-    <h1>Найди себе друга!</h1>
+    <html lang="ru">
 
-    <!--Форму размещай тут-->
+    <head>
+        <meta charset="UTF-8">
+        <title>Форма выбора питомца</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
 
-</main>
-</body>
-</html>
+    <body>
+        <main>
+            <h1>Найди себе друга!</h1>
+
+            <form action="/pets/orders" method="POST">
+
+                <label for="petType">Тип питомца:</label>
+                <select id="petType" name="petType">
+                    <option value="cat" selected>Кот</option>
+                    <option value="dog">Собака</option>
+                    <option value="bird">Птица</option>
+                </select>
+                <br><br>
+
+                <label for="pet-name">Кличка питомца:</label>
+                <input type="text" id="pet-name" name="name" placeholder="Барсик" value="Барсик">
+                <br><br>
+
+                <label>Пол:</label>
+                <label><input type="radio" name="gender" value="boy" checked> Мальчик</label>
+                <label><input type="radio" name="gender" value="girl"> Девочка</label>
+                <label><input type="radio" name="gender" value="none"> Не указан</label>
+                <br><br>
+
+                <label for="eyeColor">Цвет глаз:</label>
+                <input type="color" id="eyeColor" name="eyeColor" value="#4287f5">
+                <br><br>
+
+                <label for="tailLength">Длина хвоста (см):</label>
+                <input type="number" id="tailLength" name="tailLength" placeholder="25" value="25" min="0">
+                <br><br>
+
+                <label for="dateOfBirth">Дата рождения:</label>
+                <input type="date" id="dateOfBirth" name="dateOfBirth" value="2023-01-01">
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" value="you@example.com">
+                <br><br>
+
+                <label for="phone">Телефон:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+79990000000" value="+79990000000">
+                <br><br>
+
+                <label for="rules">
+                    <input type="checkbox" id="rules" name="rules" value="true" checked> Я согласен с правилами
+                </label>
+                <br><br>
+
+                <button type="submit">Отправить заказ</button>
+                <button type="reset">Сбросить</button>
+
+            </form>
+        </main>
+    </body>
+
+    </html>
