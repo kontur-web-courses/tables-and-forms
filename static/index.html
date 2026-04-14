@@ -8,8 +8,61 @@
 <body>
 <main>
     <h1>Найди себе друга!</h1>
+    <form action="/pets/orders" method="post">
+        <label>Ваше любимое животное
+            <select name="petType">
+                <option value="cat">Кошка</option>
+                <option value="dog">Собака</option>
+                <option value="tiger">Тигр</option>
+            </select>
+        </label>
 
-    <!--Форму размещай тут-->
+        <label>
+            <input type="radio" name="gender" value="girl"> Девочка
+        </label>
+        <label>
+            <input type="radio" name="gender" value="boy"> Мальчик
+        </label>
+        <label>
+            <input type="radio" name="gender" value="none" checked> Не имеет значения
+        </label>
+
+        <label>Цвет глаз
+            <input type="color" name="eyeColor" value="#575757">
+        </label>
+
+        <label>Длина хвоста
+            <input type="number" name="tailLength" min="7" max="120" value="7" required>
+        </label>
+
+        <label>Имя
+            <input type="text" name="name" value="Саша" minlength="3" maxlength="50" required>
+        </label>
+
+        <label>Дата рождения
+            <input type="date" name="dateOfBirth" value="1970-01-01" required>
+        </label>
+
+        <label>email
+            <input type="email" name="email" value="dfd@gmail.vom" required>
+        </label>
+
+        <label>Номер телефона
+            <input type="tel" name="phone" value="123456789" required>
+        </label>
+
+        <label>
+            <input type="checkbox" name="rules" value="true" required> Я согласен предоставить свои паспортные данные и пин код от кредитки.
+        </label>
+
+        <button type="submit">
+            Отправить форму
+        </button>
+
+        <button type="reset">
+            Сбросить
+        </button>
+    </form>
 
 </main>
 </body>
