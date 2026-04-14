@@ -9,7 +9,33 @@
 <main>
     <h1>Найди себе друга!</h1>
 
-    <!--Форму размещай тут-->
+    <form action="/pets/orders" method="post">
+        <select name="petType" required>
+            <option value="" disabled selected>Выберите тип питомца</option>
+            <option value="cat">Кот</option>
+            <option value="dog">Собака</option>
+            <option value="tiger">Тигр</option>
+        </select>
+        <select name="gender" required>
+            <option value="" disabled selected>Выберите пол</option>
+            <option value="boy">Мужской</option>
+            <option value="girl">Женский</option>
+            <option value="none">Средний</option>
+        </select>
+        
+        <input type="text" name="eyeColor" placeholder="Цвет глаз" required>
+        <input type="text" name="tailLength" placeholder="Длина хвоста" required>
+        <input type="text" name="name" placeholder="Имя" required>
+        <input type="date" name="dateOfBirth" placeholder="Дата рождения" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <input type="checkbox" name="rules" required>
+        <label for="rules">Согласен с правилами</label>
+
+        <button type="submit" class="button">Отправить</button>
+    </form>
+
+    
 
 </main>
 </body>
