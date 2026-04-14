@@ -8,8 +8,60 @@
 <body>
 <main>
     <h1>Найди себе друга!</h1>
+    <form class="form" action="/pets/orders" method="POST">
+        <label>Тип питомца:
+        <select name="petType" required>
+            <option value="">Выберите...</option>
+            <option value="cat">Кот</option>
+            <option value="dog">Собака</option>
+            <option value="tiger">Тигар</option>
+        </select>
+        </label>
 
-    <!--Форму размещай тут-->
+        <label>Пол:
+           <label>
+               <input type="radio" name="gender" value="boy" required>господин
+           </label>
+            <label>
+                <input type="radio" name="gender" value="girl" required>госпожа
+            </label>
+            <label>
+                <input type="radio" name="gender" value="none" required>другое
+            </label>
+        </label>
+
+        <label>Цвет глаз:
+            <input type="color" name="eyeColor" required>
+        </label>
+
+        <label>Длина хвоста (см):
+            <input type="number" name="tailLength" min="7" max="120" required>
+        </label>
+
+        <label>Имя хозяина:
+            <input type="text" name="name" required minlength="3" maxlength="50">
+        </label>
+
+        <label>Дата рождения:
+            <input type="date" name="dateOfBirth" required>
+        </label>
+
+        <label>Email:
+            <input type="email" name="email" placeholder="example@exampe.com" required>
+        </label>
+
+        <label>Телефон:
+            <input type="tel" name="phone" pattern="\+7\s?[\(]{0,1}\d{3}[\)]{0,1}\s?\d{3}[-]{0,1}\d{2}[-]{0,1}\d{2}" placeholder="+7 (999) 111-22-33" required>
+        </label>
+
+        <label>
+            <input type="checkbox" name="rules" value="true" required>
+            Я согласен с правилами
+        </label>
+
+        <button type="submit">Завести питомца</button>
+        <input type="reset" value="Сбросить">
+    </form>
 
 </main>
 </body>
