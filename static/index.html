@@ -9,7 +9,59 @@
 <main>
     <h1>Найди себе друга!</h1>
 
-    <!--Форму размещай тут-->
+    <form action="/pets/orders" method="POST">
+
+        <label for="name">Имя:</label><br>
+        <input type="text" id="name" name="name" value="Иван" required>
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" value="test@mail.com" required>
+        <br><br>
+
+        <label for="phone">Телефон:</label><br>
+        <input type="tel" id="phone" name="phone" value="+79991234567" required>
+        <br><br>
+
+        <label for="dateOfBirth">Дата рождения:</label><br>
+        <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+        <br><br>
+
+        <label for="eyeColor">Цвет глаз питомца:</label><br>
+        <input type="color" id="eyeColor" name="eyeColor" value="#000000">
+        <br><br>
+
+        <label for="tailLength">Длина хвоста (см):</label><br>
+        <input type="number" id="tailLength" name="tailLength" value="10">
+        <br><br>
+
+        <!-- Тип питомца -->
+        <label for="petType">Тип питомца:</label><br>
+        <select id="petType" name="petType">
+            <option value="cat" selected>Кот</option>
+            <option value="dog">Собака</option>
+            <option value="hamster">Хомяк</option>
+        </select>
+        <br><br>
+
+        <label>Пол питомца:</label><br>
+        <input type="radio" name="gender" value="boy" checked> Самец<br>
+        <input type="radio" name="gender" value="girl"> Самка<br>
+        <input type="radio" name="gender" value="none"> Не указан<br>
+
+        <br>
+
+        <label>
+            <input type="checkbox" name="rules" value="true" checked required>
+            Я согласен с правилами
+        </label>
+        <br><br>
+
+        <button type="submit">Отправить</button>
+        <button type="reset">Сбросить</button>
+
+    </form>
+
 
 </main>
 </body>
