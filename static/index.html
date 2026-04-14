@@ -10,6 +10,71 @@
     <h1>Найди себе друга!</h1>
 
     <!--Форму размещай тут-->
+    <form method="post" action="/pets/orders">
+        <div>
+            <label for="petType">Вид питомца</label>
+            <select id="petType" name="petType" required>
+                <option value="cat" selected>Кошка</option>
+                <option value="dog">Собака</option>
+                <option value="parrot">Попугай</option>
+                <option value="hamster">Хомяк</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Пол</label>
+            <label>
+                <input type="radio" name="gender" value="boy" checked> Мальчик
+            </label>
+            <label>
+                <input type="radio" name="gender" value="girl"> Девочка
+            </label>
+            <label>
+                <input type="radio" name="gender" value="none"> Не указан
+            </label>
+        </div>
+
+        <div>
+            <label for="eyeColor">Цвет глаз (HEX)</label>
+            <input type="color" id="eyeColor" name="eyeColor" value="#8B4513">
+        </div>
+
+        <div>
+            <label for="tailLength">Длина хвоста (см)</label>
+            <input type="number" id="tailLength" name="tailLength" placeholder="Введите длину" min="7" max="120" step="1">
+        </div>
+
+        <div>
+            <label for="name">Кличка</label>
+            <input type="text" id="name" name="name" placeholder="Введите кличку" minlength="3" maxlength="50" required>
+        </div>
+
+        <div>
+            <label for="dateOfBirth">Дата рождения</label>
+            <input type="date" id="dateOfBirth" name="dateOfBirth" value="2000-01-01" required>
+        </div>
+
+        <div>
+            <label for="email">Электронная почта</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+        </div>
+
+        <div>
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="Введите номер телефона" required>
+        </div>
+
+        <div>
+            <label>
+                <input type="checkbox" name="rules" value="true" checked onclick="return false;"> Я согласен с правилами заказа
+            </label>
+        </div>
+
+        <div class="buttons">
+            <button type="submit">Заказать питомца</button>
+            <button type="reset">Сбросить значения</button>
+        </div>
+    </form>
 
 </main>
 </body>
