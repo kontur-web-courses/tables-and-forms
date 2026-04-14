@@ -29,3 +29,21 @@ h1 {
 .orders {
     margin: 20px 0;
 }
+
+form {
+    margin: 30px 0;
+
+}
+
+label {
+    display: block;
+    pagging: 3px;
+}
+
+input:not([type='checkbox']):not([type='radio']) {
+    display: block;
+}
+
+textarea {
+    vertical-align: top;
+}

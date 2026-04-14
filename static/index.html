@@ -9,7 +9,47 @@
 <main>
     <h1>Найди себе друга!</h1>
 
-    <!--Форму размещай тут-->
+    <form action="/pets/orders" method="post">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Введите почту" required>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Введите имя" required>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="rules">
+        <input type="checkbox" id="rules" name="rules" value="true" required>
+        I agree to the rules
+        </label>
+
+        <label for="gender">Pet type:</label>
+        <select id="petType" name="petType" required>
+            <option value="cat">cat</option>
+            <option value="dog">dog</option>
+            <option value="tiger">tiger</option>
+        </select>
+
+        <label for="tailLength">Tail length</label>
+        <input type="number" id="tailLength" name="tailLength" min="7" max="120" required>
+
+        <label for="dateOfBirth">Date of birth:</label>
+        <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender" required>
+            <option value="boy">boy</option>
+            <option value="girl">girl</option>
+            <option value="none">none</option>
+        </select>
+
+        <label for="eyeColor">Eye color:</label>
+        <input type="color" id="eyeColor" name="eyeColor" required>
+
+        <button type="submit">Отправить форму</button>
+        <button type="reset">Сбросить</button>
+    </form>
 
 </main>
 </body>
